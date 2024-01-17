@@ -1,3 +1,15 @@
+# UICollectionView+Extensions
+
+```
+collectionView.registerCell(type: xxxCollectionViewCell.self)
+```
+
+```
+let cell: xxxCollectionViewCell = collectionView.dequeueReusableCell(forIndexPath: indexPath)
+```
+
+***
+
 # UITableView+Extensions.swift
 
 ```
