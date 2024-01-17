@@ -1,4 +1,4 @@
-# UICollectionView+Extensions
+# UICollectionView+Extensions.swift
 
 ```
 collectionView.registerCell(type: xxxCollectionViewCell.self)
@@ -10,7 +10,7 @@ let cell: xxxCollectionViewCell = collectionView.dequeueReusableCell(forIndexPat
 
 ***
 
-# UITableView+Extensions
+# UITableView+Extensions.swift
 
 ```
 tableView.registerCell(type: xxxTableViewCell.self)
