@@ -1,7 +1,5 @@
-Welcome to the ETCore wiki!
-
-Use the sidebar to navigate the Wiki! -------------------->
+Welcome to the SwiftUtilityKit wiki!
 
 ```
-import ETCore
+import SwiftUtilityKit
 ```
